@@ -1,2 +1,3 @@
-User authorization workflow
-Required Permissions (oauth)
+# User authorization workflow
+
+# Required Permissions (oauth)
