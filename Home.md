@@ -7,9 +7,19 @@ On Slack:
 
 On Google:
 * email address and basic profile info to discriminate between different users
-* metadata for files and documents in your Google Drive to access Google Drive changes stream
+* metadata fields for files and documents in your Google Drive to access Google Drive changes stream
+ * largestChangeId
+ * items.deleted
+ * items.file.explicitlyTrashed
+ * items.file.alternateLink
+ * items.file.mimeType
+ * items.file.createdDate
+ * items.file.modifiedDate
+ * items.file.sharedWithMeDate
+ * items.file.title
+ * items.file.lastModifyingUser.displayName
+ * items.file.lastModifyingUser.emailAddress
 * read access to files and documents in your Google Drive (during registration only), to allow you to choose the folder to watch
 
-We do not require any kind of write permissions on your file contents.
 
 Please also look at the FAQ session on [GDrive2Slack](http://gdrive2slack.optionfactory.net) homepage.
