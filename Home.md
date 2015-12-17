@@ -1,20 +1,5 @@
-# User authorization workflow
-* TBD
-
 # Required Permissions (oauth)
+* Please look at the FAQ session on [GDrive2Slack](gdrive2slack.optionfactory.net) homepage.
 
-On Google Drive (changes stream):
-* largestChangeId
-* items.deleted
-* items.file.explicitlyTrashed
-* items.file.alternateLink
-* items.file.mimeType
-* items.file.createdDate
-* items.file.modifiedDate
-* items.file.sharedWithMeDate
-* items.file.title
-* items.file.lastModifyingUser.displayName
-* items.file.lastModifyingUser.emailAddress
-
-On Slack domain:
+# User authorization workflow
 * TBD
